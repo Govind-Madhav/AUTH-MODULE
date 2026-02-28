@@ -49,5 +49,5 @@ app.use('/auth', authSystem.router);
 
 app.listen(PORT, () => {
     console.log(`Auth Engine server running on http://localhost:${PORT}`);
-    console.log('✨ SQLite Database Storage Adapter is active.');
+    console.log('SQLite Database Storage Adapter is active.');
 });

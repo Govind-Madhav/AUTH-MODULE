@@ -1,0 +1,13 @@
+﻿Repository: AUTH-MODULE
+Source folder: E:\My projects\AUTH MODULE
+Date: 2026-11-20 21:27:10
+
+Environment and credential files (restore to this exact repository-relative path):
+
+- .env.example
+- auth-engine/.env
+- auth-engine/.env.example
+- frontend/.env
+- frontend/.env.example
+
+Each path is relative to this repository root.
